@@ -1,7 +1,7 @@
 {
   "name": "拼音乐园",
   "short_name": "拼音乐园",
-  "description": "小学低年级拼音学习：拼一拼、认一认、读一读",
+  "description": "一年级拼音、识字、阅读和数学速算学习，包含练习与森林学习跑酷",
   "lang": "zh-CN",
   "start_url": "./index.html",
   "scope": "./",
