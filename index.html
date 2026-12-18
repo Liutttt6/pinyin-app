@@ -189,25 +189,6 @@
         <canvas id="run-canvas" tabindex="0" aria-label="学习跑酷游戏画面。左右方向键换道，向上键跳跃，向下键下滑。"></canvas>
         <div class="run-boost-badge hidden" id="run-boost-badge" aria-label="加速冲刺剩余时间">⚡ 冲刺 <strong id="run-boost">5.0</strong> 秒</div>
 
-        <div class="run-question hidden" id="run-question" aria-live="polite" aria-atomic="true">
-          <div class="run-question-meta">
-            <span class="run-category" id="run-category">图片识字</span>
-            <button type="button" class="run-listen" id="run-listen">🔊 听题</button>
-          </div>
-          <div class="run-prompt-row">
-            <canvas id="run-picture" class="hidden" width="180" height="180" role="img" aria-label="题目识字图片"></canvas>
-            <div class="run-prompt-copy">
-              <div class="run-prompt" id="run-prompt"></div>
-              <div class="run-prompt-text" id="run-prompt-text"></div>
-            </div>
-          </div>
-          <div class="run-gate-hint">点答案可换道，穿过对应的大门时判定</div>
-          <div class="run-options" id="run-options" aria-label="三个答案选项">
-            <button type="button" class="run-option" data-run-lane="0" aria-pressed="false"><span class="run-lane-name">左门</span><span class="run-option-label"></span></button>
-            <button type="button" class="run-option" data-run-lane="1" aria-pressed="false"><span class="run-lane-name">中门</span><span class="run-option-label"></span></button>
-            <button type="button" class="run-option" data-run-lane="2" aria-pressed="false"><span class="run-lane-name">右门</span><span class="run-option-label"></span></button>
-          </div>
-        </div>
 
         <div class="run-feedback hidden" id="run-feedback" role="status" aria-live="polite"></div>
 
@@ -229,6 +210,27 @@
             <div class="run-review hidden" id="run-review"></div>
             <button type="button" class="run-primary" id="run-start">▶ 开始闯关</button>
           </div>
+        </div>
+      </div>
+
+      <!-- 题干放在人物身后的画面下方，不遮挡前方答案门 -->
+      <div class="run-question hidden" id="run-question" aria-live="polite" aria-atomic="true">
+        <div class="run-question-meta">
+          <span class="run-category" id="run-category">图片识字</span>
+          <button type="button" class="run-listen" id="run-listen">🔊 听题</button>
+        </div>
+        <div class="run-prompt-row">
+          <canvas id="run-picture" class="hidden" width="180" height="180" role="img" aria-label="题目识字图片"></canvas>
+          <div class="run-prompt-copy">
+            <div class="run-prompt" id="run-prompt"></div>
+            <div class="run-prompt-text" id="run-prompt-text"></div>
+          </div>
+        </div>
+        <div class="run-gate-hint">点答案可换道，穿过对应的大门时判定</div>
+        <div class="run-options" id="run-options" aria-label="三个答案选项">
+          <button type="button" class="run-option" data-run-lane="0" aria-pressed="false"><span class="run-lane-name">左门</span><span class="run-option-label"></span></button>
+          <button type="button" class="run-option" data-run-lane="1" aria-pressed="false"><span class="run-lane-name">中门</span><span class="run-option-label"></span></button>
+          <button type="button" class="run-option" data-run-lane="2" aria-pressed="false"><span class="run-lane-name">右门</span><span class="run-option-label"></span></button>
         </div>
       </div>
 

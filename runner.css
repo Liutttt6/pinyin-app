@@ -3,7 +3,7 @@
 .tabs { flex-wrap: wrap; justify-content: center; }
 .runner-app { max-width: 1080px; margin: 0 auto; }
 .runner-app .hidden { display: none !important; }
-.runner-shell { display: grid; gap: 8px; }
+.runner-shell { position: relative; display: grid; gap: 8px; }
 .runner-toolbar {
   display: flex; align-items: center; justify-content: space-between; gap: 8px;
   padding: 7px 10px; border-radius: 14px; background: #fff;
@@ -37,9 +37,9 @@
   box-shadow: 0 3px 10px rgba(139, 69, 19, .25); pointer-events: none;
 }
 .run-question {
-  position: absolute; z-index: 3; top: 10px; left: 50%; transform: translateX(-50%);
+  position: absolute; z-index: 3; top: 64px; left: 50%; transform: translateX(-50%);
   width: min(94%, 700px); padding: 9px 12px; border: 3px solid #ffd666;
-  border-radius: 17px; background: rgba(255, 253, 245, .96);
+  border-radius: 17px; background: #fffdf5;
   box-shadow: 0 5px 18px rgba(61, 57, 37, .18);
 }
 .run-question-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
@@ -142,7 +142,11 @@
   .run-stat strong { font-size: 15px; }
   .run-icon-btn { padding: 4px 7px; font-size: 13px; }
   .run-stage { height: clamp(330px, 52vh, 500px); border-radius: 17px; }
-  .run-question { top: 6px; padding: 7px 9px; }
+  .run-question {
+    position: relative; z-index: auto; top: auto; left: auto; transform: none;
+    width: 100%; margin: 0 auto; padding: 7px 9px;
+  }
+  .runner-app.has-question .run-stage { height: clamp(230px, 36vh, 340px); }
   #run-picture { width: 64px; height: 64px; flex-basis: 64px; }
   .run-prompt-row { gap: 7px; }
   .run-prompt-text { font-size: clamp(22px, 6vw, 34px); }

@@ -7,6 +7,7 @@
 
   const ctx = canvas.getContext('2d');
   const ui = {
+    root: document.getElementById('runner'),
     stage: document.getElementById('run-stage'),
     stars: document.getElementById('run-stars'),
     distance: document.getElementById('run-distance'),
@@ -180,6 +181,7 @@
   }
 
   function showFeedback(text, type = 'ok', duration = 2.5) {
+    ui.root.classList.remove('has-question');
     ui.question.classList.add('hidden');
     ui.feedback.textContent = text;
     ui.feedback.className = `run-feedback ${type}`;
@@ -188,6 +190,7 @@
 
   function showQuestion(question) {
     ui.feedback.classList.add('hidden');
+    ui.root.classList.add('has-question');
     ui.question.classList.remove('hidden');
     ui.category.textContent = Questions.CATEGORY_LABELS[question.category];
     ui.category.dataset.category = question.category;
@@ -324,6 +327,10 @@
     ui.question.classList.add('hidden');
     ui.feedback.classList.add('hidden');
     ui.overlay.classList.add('hidden');
+    ui.root.classList.remove('has-question');
+    ui.question.classList.add('hidden');
+    ui.feedback.classList.add('hidden');
+    ui.overlay.classList.add('hidden');
     ui.pause.disabled = false;
     ui.pause.textContent = '⏸ 暂停';
     updateHUD();
@@ -358,6 +365,8 @@
     raf = null;
     gate = null;
     boostTime = 0;
+    ui.root.classList.remove('has-question');
+    ui.question.classList.add('hidden');
     bestScore = Math.max(bestScore, currentScore());
     writeStorage(BEST_KEY, bestScore);
     setOverlay('ended');
